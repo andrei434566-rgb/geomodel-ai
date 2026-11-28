@@ -1,0 +1,2 @@
+cadquery==2.8.0
+plotly==6.6.0
